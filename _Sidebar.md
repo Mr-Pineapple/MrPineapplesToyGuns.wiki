@@ -6,4 +6,4 @@
 
 </details>
 
-<h2><a href="https://github.com/Mr-Pineapple/MrPineapplesToyGuns/wiki">📖 Content</a></h2>
+<h2><a href="https://github.com/Mr-Pineapple/MrPineapplesToyGuns/wiki#content">📖 Content</a></h2>
